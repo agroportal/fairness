@@ -900,7 +900,7 @@
     "R1": {
       "label": "Ontologies and ontology metadata are richly described with a plurality of accurate and relevant attributes.",
       "maxCredits": 32,
-      "portalMaxCredits": 5,
+      "portalMaxCredits": 8,
       "questions": {
         "R1Q1": {
           "question": "Does the ontology provide information about how classes or concepts are defined?",
